@@ -1,16 +1,12 @@
-## Hi there 👋
+Tuliskan apa yang anda ketahui soal Web Development dan Software Engineering.
+Jawab : 
+Web Development adalah pemrogramman yang berisikan frontend sebagai tampilan dan backend sebagai jalan logika pemrogrammannya. yang ditampilkan kedalam sebuah halaman website.
+Software Engineering merupakan orang yang melakukan program perangkat lunak yang mendukung web development dalam menjalankan program
 
-<!--
-**hilwa-izzatinnafisah/Hilwa-Izzatinnafisah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+2. b. Analisa fitur apa saja yang ada di portal berita ini, edit UI homepagenya dan  jalankan di komputer/laptop kalian, kemudian bikin pull request atas nama anda+tanggal tes.
+   jawab :
+   - fitur login dan register
+   - fitur pemilihan category
+   - fitur lihat detail
+   
